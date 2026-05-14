@@ -1,0 +1,12 @@
+seed: 42
+device: auto       # cuda if available else cpu
+paths:
+  data_raw:       data/raw
+  data_interim:   data/interim
+  data_processed: data/processed
+  results:        results
+  figures:        reports/figures
+wandb:
+  project:    sos-edgerpm
+  entity:     null
+  mode:       online

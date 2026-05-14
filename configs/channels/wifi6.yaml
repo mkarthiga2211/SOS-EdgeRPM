@@ -1,0 +1,7 @@
+# WiFi 6 Channel Model (IEEE 802.11ax TGax)
+standard: "802.11ax"
+band_ghz: 5.0
+bandwidth_mhz: 80
+spatial_streams: 2
+mcs_index: 11
+path_loss: "Indoor_Model_F"

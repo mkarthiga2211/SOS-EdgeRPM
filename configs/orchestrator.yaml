@@ -1,0 +1,7 @@
+# Orchestrator Configuration
+qos_contracts:
+  latency_threshold_ms: 20
+  reliability_min: 0.99
+ewc_lambda: 400.0  # Continual learning lambda
+scheduling_strategy: "transformer_based"
+offloading_decision_interval_sec: 1.0

@@ -1,0 +1,7 @@
+# 5G NR Channel Model (3GPP TR 38.901 CDL-C)
+carrier_frequency_ghz: 3.5
+bandwidth_mhz: 100
+scenarios: ["UMi-StreetCanyon", "UMa"]
+path_loss_model: "TR38901"
+fading: "CDL-C"
+tx_power_dbm: 23

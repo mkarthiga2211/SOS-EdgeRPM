@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+ 
+# Data
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+ 
+# Results
+results/wandb/*
+results/models/*.pt
+results/models/*.pth
+results/logs/*.log
+results/evaluation_results.json
+ 
+# Models
+*.h5
+*.pt
+ 
+# Environment
+.env
+.venv
+venv/
+ENV/
+ 
+# Reports
+reports/manuscript/build/
+reports/figures/*.pdf
+reports/figures/*.png
+ 
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo

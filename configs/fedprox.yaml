@@ -1,0 +1,10 @@
+# Federated Learning (FedProx) Configuration
+num_rounds: 50
+local_epochs: 5
+mu: 0.01  # FedProx proximal term
+differential_privacy:
+  enabled: true
+  epsilon: 1.2
+  delta: 1e-5
+  max_grad_norm: 1.0
+  sigma: 0.5  # Noise multiplier

@@ -1,0 +1,7 @@
+# Pruned ViT Specification
+model_name: "vit_tiny_patch16_224"
+pruning_ratio: 0.86
+pruning_method: "l1_unstructured"
+image_size: 224
+num_classes: 5  # Example for MIT-BIH classification
+pretrained: true

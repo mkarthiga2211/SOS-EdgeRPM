@@ -1,0 +1,8 @@
+# LoRa Channel Model (Okumura-Hata)
+frequency_mhz: 868
+spreading_factor: 12
+bandwidth_khz: 125
+coding_rate: "4/5"
+tx_power_dbm: 14
+path_loss_model: "Okumura-Hata"
+environment: "Urban"
