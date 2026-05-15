@@ -1,0 +1,45 @@
+version: '3.8'
+ 
+services:
+  endpi:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.endpi
+    container_name: sos_endpi
+    networks:
+      - sosnet
+    deploy:
+      resources:
+        limits:
+          cpus: '1.5'
+          memory: 4G
+    ports:
+      - "5001:5001"
+ 
+  nearedge:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.nearedge
+    container_name: sos_nearedge
+    networks:
+      - sosnet
+    deploy:
+      resources:
+        limits:
+          memory: 4G
+    ports:
+      - "5002:5002"
+ 
+  faredge:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.faredge
+    container_name: sos_faredge
+    networks:
+      - sosnet
+    ports:
+      - "5003:5003"
+ 
+networks:
+  sosnet:
+    driver: bridge

@@ -1,7 +1,7 @@
 seed: 42
 device: auto       # cuda if available else cpu
 paths:
-  data_raw:       data/raw
+  data_raw:       "D:/C_Research works/Tharsanee_Work 1_14.05.2026/SOS-EdgeRPM/Dataset"
   data_interim:   data/interim
   data_processed: data/processed
   results:        results

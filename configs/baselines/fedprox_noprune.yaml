@@ -1,0 +1,11 @@
+mu: 0.01
+rounds: 100
+clients_per_round: 10
+local_epochs: 2
+dp:
+  enabled: false
+model:
+  embed_dim: 768
+  depth: 12
+  n_heads: 12
+  ffn_dim: 3072

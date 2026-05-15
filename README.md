@@ -26,3 +26,7 @@ python reproduce_all.py --phase 1
  
 ## Reproducibility
 All experiments are conducted with a fixed random seed of `42` to ensure consistent results across different runs and environments. The project uses a Conda environment for dependency management.
+ 
+## External Dependencies
+*   **MATLAB R2023b + 5G Toolbox**: Required for high-fidelity 5G channel simulations.
+*   **Python Fallback**: If MATLAB is unavailable, the framework utilizes `src/sosedgerpm/channels/nr5g.py`, which implements the TR 38.901 CDL-C model numerically using NumPy and SciPy.

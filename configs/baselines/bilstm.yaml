@@ -1,0 +1,12 @@
+model:
+  type: bilstm
+  in_channels: 12
+  n_classes: 5
+training:
+  optimizer: AdamW
+  lr: 5e-4
+  weight_decay: 1e-4
+  batch_size: 64
+  epochs: 80
+  scheduler: CosineAnnealingLR
+  label_smoothing: 0.05

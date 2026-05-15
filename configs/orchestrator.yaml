@@ -1,7 +1,20 @@
-# Orchestrator Configuration
-qos_contracts:
-  latency_threshold_ms: 20
-  reliability_min: 0.99
-ewc_lambda: 400.0  # Continual learning lambda
-scheduling_strategy: "transformer_based"
-offloading_decision_interval_sec: 1.0
+ewc:
+  lambda: 5000
+scheduler:
+  n_heads: 8
+  d_model: 64
+  temperature: 0.7
+  reschedule_period_ms: 200
+qos_defaults:
+  icu:
+    max_latency_ms: 20
+    min_accuracy: 0.95
+    priority_class: 1
+  ward:
+    max_latency_ms: 100
+    min_accuracy: 0.92
+    priority_class: 2
+  home:
+    max_latency_ms: 500
+    min_accuracy: 0.85
+    priority_class: 3

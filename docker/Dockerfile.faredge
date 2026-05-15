@@ -1,0 +1,12 @@
+# FAR Tier - RTX 3090 / Cloud Server Emulator
+FROM nvcr.io/nvidia/pytorch:23.10-py3
+ 
+RUN pip install --no-cache-dir \
+    flask \
+    loguru
+ 
+WORKDIR /app
+COPY . /app
+ 
+EXPOSE 5003
+CMD ["python", "src/sosedgerpm/edge/runtime_server.py", "--tier", "faredge"]

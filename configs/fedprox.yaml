@@ -1,10 +1,14 @@
-# Federated Learning (FedProx) Configuration
-num_rounds: 50
-local_epochs: 5
-mu: 0.01  # FedProx proximal term
-differential_privacy:
+rounds: 100
+clients_per_round: 10
+client_batch_size: 32
+local_epochs: 2
+mu: 0.01
+max_grad_norm: 1.0
+target_epsilon: 1.2
+target_delta: 1.0e-5
+initial_noise_multiplier: 1.1
+adaptive_noise:
   enabled: true
-  epsilon: 1.2
-  delta: 1e-5
-  max_grad_norm: 1.0
-  sigma: 0.5  # Noise multiplier
+  plateau_window: 3
+  plateau_threshold: 0.001
+  reduction_factor: 0.9

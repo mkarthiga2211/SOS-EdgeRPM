@@ -1,10 +1,17 @@
-# TFT Hyperparameters
-learning_rate: 1e-3
-hidden_size: 64
-attention_head_size: 4
-dropout: 0.1
-hidden_continuous_size: 32
-output_size: 7  # F1-macro target
-max_prediction_length: 24
-max_encoder_length: 168
-batch_size: 64
+model:
+  n_leads: 12
+  seq_len: 100
+  d_model: 256
+  n_heads: 4
+  n_blocks: 3
+  dropout: 0.1
+training:
+  optimizer: AdamW
+  lr: 2e-4
+  weight_decay: 1e-4
+  batch_size: 64
+  epochs: 80
+  scheduler: CosineAnnealingLR
+  label_smoothing: 0.05
+  grad_clip: 1.0
+  mixed_precision: true

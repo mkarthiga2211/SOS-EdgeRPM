@@ -1,3 +1,3 @@
 # download_data.sh
-python src/sosedgerpm/data/download.py --dataset ptb-xl
-python src/sosedgerpm/data/download.py --dataset mitbih
+python -m sosedgerpm.data.download ptbxl
+python -m sosedgerpm.data.download mitbih

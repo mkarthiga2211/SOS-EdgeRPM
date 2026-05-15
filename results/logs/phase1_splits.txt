@@ -1,0 +1,10 @@
+--- SOS-EdgeRPM Split Validation Report ---
+Split train: 619 records (65.02%)
+  Class distribution: {'CD': 0.0888529886914378, 'HYP': 0.0420032310177706, 'MI': 0.1777059773828756, 'NORM': 0.5573505654281099, 'STTC': 0.13408723747980614}
+  Patient disjointness: PASSED
+Split val: 88 records (9.24%)
+  Class distribution: {'CD': 0.06818181818181818, 'HYP': 0.045454545454545456, 'MI': 0.17045454545454544, 'NORM': 0.5454545454545454, 'STTC': 0.17045454545454544}
+  Patient disjointness: PASSED
+Split test: 245 records (25.74%)
+  Class distribution: {'CD': 0.11020408163265306, 'HYP': 0.04897959183673469, 'MI': 0.20816326530612245, 'NORM': 0.5020408163265306, 'STTC': 0.1306122448979592}
+  Patient disjointness: PASSED

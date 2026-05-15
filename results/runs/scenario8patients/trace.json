@@ -1,0 +1,2242 @@
+[
+    {
+        "time": 0.0,
+        "patient": "Patient_1",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 0.0,
+        "patient": "Patient_2",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 0.0,
+        "patient": "Patient_3",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 0.0,
+        "patient": "Patient_4",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 0.0,
+        "patient": "Patient_5",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 0.0,
+        "patient": "Patient_6",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 0.0,
+        "patient": "Patient_7",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 0.0,
+        "patient": "Patient_8",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 0.5,
+        "patient": "Patient_1",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 0.5,
+        "patient": "Patient_2",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 0.5,
+        "patient": "Patient_3",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 0.5,
+        "patient": "Patient_4",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 0.5,
+        "patient": "Patient_5",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 0.5,
+        "patient": "Patient_6",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 0.5,
+        "patient": "Patient_7",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 0.5,
+        "patient": "Patient_8",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 1.0,
+        "patient": "Patient_1",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 1.0,
+        "patient": "Patient_2",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 1.0,
+        "patient": "Patient_3",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 1.0,
+        "patient": "Patient_4",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 1.0,
+        "patient": "Patient_5",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 1.0,
+        "patient": "Patient_6",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 1.0,
+        "patient": "Patient_7",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 1.0,
+        "patient": "Patient_8",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 1.5,
+        "patient": "Patient_1",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 1.5,
+        "patient": "Patient_2",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 1.5,
+        "patient": "Patient_3",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 1.5,
+        "patient": "Patient_4",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 1.5,
+        "patient": "Patient_5",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 1.5,
+        "patient": "Patient_6",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 1.5,
+        "patient": "Patient_7",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 1.5,
+        "patient": "Patient_8",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 2.0,
+        "patient": "Patient_1",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 2.0,
+        "patient": "Patient_2",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 2.0,
+        "patient": "Patient_3",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 2.0,
+        "patient": "Patient_4",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 2.0,
+        "patient": "Patient_5",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 2.0,
+        "patient": "Patient_6",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 2.0,
+        "patient": "Patient_7",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 2.0,
+        "patient": "Patient_8",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 2.5,
+        "patient": "Patient_1",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 2.5,
+        "patient": "Patient_2",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 2.5,
+        "patient": "Patient_3",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 2.5,
+        "patient": "Patient_4",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 2.5,
+        "patient": "Patient_5",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 2.5,
+        "patient": "Patient_6",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 2.5,
+        "patient": "Patient_7",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 2.5,
+        "patient": "Patient_8",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 3.0,
+        "patient": "Patient_1",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 3.0,
+        "patient": "Patient_2",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 3.0,
+        "patient": "Patient_3",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 3.0,
+        "patient": "Patient_4",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 3.0,
+        "patient": "Patient_5",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 3.0,
+        "patient": "Patient_6",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 3.0,
+        "patient": "Patient_7",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 3.0,
+        "patient": "Patient_8",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 3.5,
+        "patient": "Patient_1",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 3.5,
+        "patient": "Patient_2",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 3.5,
+        "patient": "Patient_3",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 3.5,
+        "patient": "Patient_4",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 3.5,
+        "patient": "Patient_5",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 3.5,
+        "patient": "Patient_6",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 3.5,
+        "patient": "Patient_7",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 3.5,
+        "patient": "Patient_8",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 4.0,
+        "patient": "Patient_1",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 4.0,
+        "patient": "Patient_2",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 4.0,
+        "patient": "Patient_3",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 4.0,
+        "patient": "Patient_4",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 4.0,
+        "patient": "Patient_5",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 4.0,
+        "patient": "Patient_6",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 4.0,
+        "patient": "Patient_7",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 4.0,
+        "patient": "Patient_8",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 4.5,
+        "patient": "Patient_1",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 4.5,
+        "patient": "Patient_2",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 4.5,
+        "patient": "Patient_3",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 4.5,
+        "patient": "Patient_4",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 4.5,
+        "patient": "Patient_5",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 4.5,
+        "patient": "Patient_6",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 4.5,
+        "patient": "Patient_7",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 4.5,
+        "patient": "Patient_8",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 5.0,
+        "patient": "Patient_1",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 5.0,
+        "patient": "Patient_2",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 5.0,
+        "patient": "Patient_3",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 5.0,
+        "patient": "Patient_4",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 5.0,
+        "patient": "Patient_5",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 5.0,
+        "patient": "Patient_6",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 5.0,
+        "patient": "Patient_7",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 5.0,
+        "patient": "Patient_8",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 5.5,
+        "patient": "Patient_1",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 5.5,
+        "patient": "Patient_2",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 5.5,
+        "patient": "Patient_3",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 5.5,
+        "patient": "Patient_4",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 5.5,
+        "patient": "Patient_5",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 5.5,
+        "patient": "Patient_6",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 5.5,
+        "patient": "Patient_7",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 5.5,
+        "patient": "Patient_8",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 6.0,
+        "patient": "Patient_1",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 6.0,
+        "patient": "Patient_2",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 6.0,
+        "patient": "Patient_3",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 6.0,
+        "patient": "Patient_4",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 6.0,
+        "patient": "Patient_5",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 6.0,
+        "patient": "Patient_6",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 6.0,
+        "patient": "Patient_7",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 6.0,
+        "patient": "Patient_8",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 6.5,
+        "patient": "Patient_1",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 6.5,
+        "patient": "Patient_2",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 6.5,
+        "patient": "Patient_3",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 6.5,
+        "patient": "Patient_4",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 6.5,
+        "patient": "Patient_5",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 6.5,
+        "patient": "Patient_6",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 6.5,
+        "patient": "Patient_7",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 6.5,
+        "patient": "Patient_8",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 7.0,
+        "patient": "Patient_1",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 7.0,
+        "patient": "Patient_2",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 7.0,
+        "patient": "Patient_3",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 7.0,
+        "patient": "Patient_4",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 7.0,
+        "patient": "Patient_5",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 7.0,
+        "patient": "Patient_6",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 7.0,
+        "patient": "Patient_7",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 7.0,
+        "patient": "Patient_8",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 7.5,
+        "patient": "Patient_1",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 7.5,
+        "patient": "Patient_2",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 7.5,
+        "patient": "Patient_3",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 7.5,
+        "patient": "Patient_4",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 7.5,
+        "patient": "Patient_5",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 7.5,
+        "patient": "Patient_6",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 7.5,
+        "patient": "Patient_7",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 7.5,
+        "patient": "Patient_8",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 8.0,
+        "patient": "Patient_1",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 8.0,
+        "patient": "Patient_2",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 8.0,
+        "patient": "Patient_3",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 8.0,
+        "patient": "Patient_4",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 8.0,
+        "patient": "Patient_5",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 8.0,
+        "patient": "Patient_6",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 8.0,
+        "patient": "Patient_7",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 8.0,
+        "patient": "Patient_8",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 8.5,
+        "patient": "Patient_1",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 8.5,
+        "patient": "Patient_2",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 8.5,
+        "patient": "Patient_3",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 8.5,
+        "patient": "Patient_4",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 8.5,
+        "patient": "Patient_5",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 8.5,
+        "patient": "Patient_6",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 8.5,
+        "patient": "Patient_7",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 8.5,
+        "patient": "Patient_8",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 9.0,
+        "patient": "Patient_1",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 9.0,
+        "patient": "Patient_2",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 9.0,
+        "patient": "Patient_3",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 9.0,
+        "patient": "Patient_4",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 9.0,
+        "patient": "Patient_5",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 9.0,
+        "patient": "Patient_6",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 9.0,
+        "patient": "Patient_7",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 9.0,
+        "patient": "Patient_8",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 9.5,
+        "patient": "Patient_1",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 9.5,
+        "patient": "Patient_2",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 9.5,
+        "patient": "Patient_3",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 9.5,
+        "patient": "Patient_4",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 9.5,
+        "patient": "Patient_5",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 9.5,
+        "patient": "Patient_6",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 9.5,
+        "patient": "Patient_7",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 9.5,
+        "patient": "Patient_8",
+        "tier": "END",
+        "snr": 20,
+        "event": null
+    },
+    {
+        "time": 10.0,
+        "patient": "Patient_1",
+        "tier": "FAR",
+        "snr": 5,
+        "event": "SNR Drop Detected"
+    },
+    {
+        "time": 10.0,
+        "patient": "Patient_2",
+        "tier": "FAR",
+        "snr": 5,
+        "event": "SNR Drop Detected"
+    },
+    {
+        "time": 10.0,
+        "patient": "Patient_3",
+        "tier": "FAR",
+        "snr": 5,
+        "event": "SNR Drop Detected"
+    },
+    {
+        "time": 10.0,
+        "patient": "Patient_4",
+        "tier": "FAR",
+        "snr": 5,
+        "event": "SNR Drop Detected"
+    },
+    {
+        "time": 10.0,
+        "patient": "Patient_5",
+        "tier": "FAR",
+        "snr": 5,
+        "event": "SNR Drop Detected"
+    },
+    {
+        "time": 10.0,
+        "patient": "Patient_6",
+        "tier": "FAR",
+        "snr": 5,
+        "event": "SNR Drop Detected"
+    },
+    {
+        "time": 10.0,
+        "patient": "Patient_7",
+        "tier": "FAR",
+        "snr": 5,
+        "event": "SNR Drop Detected"
+    },
+    {
+        "time": 10.0,
+        "patient": "Patient_8",
+        "tier": "FAR",
+        "snr": 5,
+        "event": "SNR Drop Detected"
+    },
+    {
+        "time": 10.5,
+        "patient": "Patient_1",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 10.5,
+        "patient": "Patient_2",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 10.5,
+        "patient": "Patient_3",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 10.5,
+        "patient": "Patient_4",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 10.5,
+        "patient": "Patient_5",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 10.5,
+        "patient": "Patient_6",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 10.5,
+        "patient": "Patient_7",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 10.5,
+        "patient": "Patient_8",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 11.0,
+        "patient": "Patient_1",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 11.0,
+        "patient": "Patient_2",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 11.0,
+        "patient": "Patient_3",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 11.0,
+        "patient": "Patient_4",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 11.0,
+        "patient": "Patient_5",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 11.0,
+        "patient": "Patient_6",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 11.0,
+        "patient": "Patient_7",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 11.0,
+        "patient": "Patient_8",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 11.5,
+        "patient": "Patient_1",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 11.5,
+        "patient": "Patient_2",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 11.5,
+        "patient": "Patient_3",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 11.5,
+        "patient": "Patient_4",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 11.5,
+        "patient": "Patient_5",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 11.5,
+        "patient": "Patient_6",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 11.5,
+        "patient": "Patient_7",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 11.5,
+        "patient": "Patient_8",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 12.0,
+        "patient": "Patient_1",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 12.0,
+        "patient": "Patient_2",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 12.0,
+        "patient": "Patient_3",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 12.0,
+        "patient": "Patient_4",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 12.0,
+        "patient": "Patient_5",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 12.0,
+        "patient": "Patient_6",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 12.0,
+        "patient": "Patient_7",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 12.0,
+        "patient": "Patient_8",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 12.5,
+        "patient": "Patient_1",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 12.5,
+        "patient": "Patient_2",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 12.5,
+        "patient": "Patient_3",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 12.5,
+        "patient": "Patient_4",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 12.5,
+        "patient": "Patient_5",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 12.5,
+        "patient": "Patient_6",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 12.5,
+        "patient": "Patient_7",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 12.5,
+        "patient": "Patient_8",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 13.0,
+        "patient": "Patient_1",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 13.0,
+        "patient": "Patient_2",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 13.0,
+        "patient": "Patient_3",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 13.0,
+        "patient": "Patient_4",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 13.0,
+        "patient": "Patient_5",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 13.0,
+        "patient": "Patient_6",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 13.0,
+        "patient": "Patient_7",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 13.0,
+        "patient": "Patient_8",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 13.5,
+        "patient": "Patient_1",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 13.5,
+        "patient": "Patient_2",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 13.5,
+        "patient": "Patient_3",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 13.5,
+        "patient": "Patient_4",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 13.5,
+        "patient": "Patient_5",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 13.5,
+        "patient": "Patient_6",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 13.5,
+        "patient": "Patient_7",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 13.5,
+        "patient": "Patient_8",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 14.0,
+        "patient": "Patient_1",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 14.0,
+        "patient": "Patient_2",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 14.0,
+        "patient": "Patient_3",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 14.0,
+        "patient": "Patient_4",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 14.0,
+        "patient": "Patient_5",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 14.0,
+        "patient": "Patient_6",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 14.0,
+        "patient": "Patient_7",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 14.0,
+        "patient": "Patient_8",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 14.5,
+        "patient": "Patient_1",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 14.5,
+        "patient": "Patient_2",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 14.5,
+        "patient": "Patient_3",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 14.5,
+        "patient": "Patient_4",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 14.5,
+        "patient": "Patient_5",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 14.5,
+        "patient": "Patient_6",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 14.5,
+        "patient": "Patient_7",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 14.5,
+        "patient": "Patient_8",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 15.0,
+        "patient": "Patient_1",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 15.0,
+        "patient": "Patient_2",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 15.0,
+        "patient": "Patient_3",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 15.0,
+        "patient": "Patient_4",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 15.0,
+        "patient": "Patient_5",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 15.0,
+        "patient": "Patient_6",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 15.0,
+        "patient": "Patient_7",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 15.0,
+        "patient": "Patient_8",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 15.5,
+        "patient": "Patient_1",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 15.5,
+        "patient": "Patient_2",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 15.5,
+        "patient": "Patient_3",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 15.5,
+        "patient": "Patient_4",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 15.5,
+        "patient": "Patient_5",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 15.5,
+        "patient": "Patient_6",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 15.5,
+        "patient": "Patient_7",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 15.5,
+        "patient": "Patient_8",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 16.0,
+        "patient": "Patient_1",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 16.0,
+        "patient": "Patient_2",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 16.0,
+        "patient": "Patient_3",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 16.0,
+        "patient": "Patient_4",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 16.0,
+        "patient": "Patient_5",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 16.0,
+        "patient": "Patient_6",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 16.0,
+        "patient": "Patient_7",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 16.0,
+        "patient": "Patient_8",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 16.5,
+        "patient": "Patient_1",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 16.5,
+        "patient": "Patient_2",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 16.5,
+        "patient": "Patient_3",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 16.5,
+        "patient": "Patient_4",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 16.5,
+        "patient": "Patient_5",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 16.5,
+        "patient": "Patient_6",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 16.5,
+        "patient": "Patient_7",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 16.5,
+        "patient": "Patient_8",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 17.0,
+        "patient": "Patient_1",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 17.0,
+        "patient": "Patient_2",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 17.0,
+        "patient": "Patient_3",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 17.0,
+        "patient": "Patient_4",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 17.0,
+        "patient": "Patient_5",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 17.0,
+        "patient": "Patient_6",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 17.0,
+        "patient": "Patient_7",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 17.0,
+        "patient": "Patient_8",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 17.5,
+        "patient": "Patient_1",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 17.5,
+        "patient": "Patient_2",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 17.5,
+        "patient": "Patient_3",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 17.5,
+        "patient": "Patient_4",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 17.5,
+        "patient": "Patient_5",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 17.5,
+        "patient": "Patient_6",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 17.5,
+        "patient": "Patient_7",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 17.5,
+        "patient": "Patient_8",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 18.0,
+        "patient": "Patient_1",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 18.0,
+        "patient": "Patient_2",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 18.0,
+        "patient": "Patient_3",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 18.0,
+        "patient": "Patient_4",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 18.0,
+        "patient": "Patient_5",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 18.0,
+        "patient": "Patient_6",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 18.0,
+        "patient": "Patient_7",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 18.0,
+        "patient": "Patient_8",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 18.5,
+        "patient": "Patient_1",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 18.5,
+        "patient": "Patient_2",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 18.5,
+        "patient": "Patient_3",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 18.5,
+        "patient": "Patient_4",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 18.5,
+        "patient": "Patient_5",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 18.5,
+        "patient": "Patient_6",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 18.5,
+        "patient": "Patient_7",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 18.5,
+        "patient": "Patient_8",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 19.0,
+        "patient": "Patient_1",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 19.0,
+        "patient": "Patient_2",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 19.0,
+        "patient": "Patient_3",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 19.0,
+        "patient": "Patient_4",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 19.0,
+        "patient": "Patient_5",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 19.0,
+        "patient": "Patient_6",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 19.0,
+        "patient": "Patient_7",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 19.0,
+        "patient": "Patient_8",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 19.5,
+        "patient": "Patient_1",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 19.5,
+        "patient": "Patient_2",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 19.5,
+        "patient": "Patient_3",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 19.5,
+        "patient": "Patient_4",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 19.5,
+        "patient": "Patient_5",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 19.5,
+        "patient": "Patient_6",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 19.5,
+        "patient": "Patient_7",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    },
+    {
+        "time": 19.5,
+        "patient": "Patient_8",
+        "tier": "FAR",
+        "snr": 5,
+        "event": null
+    }
+]

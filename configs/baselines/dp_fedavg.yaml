@@ -1,0 +1,10 @@
+rounds: 100
+clients_per_round: 10
+client_batch_size: 32
+local_epochs: 2
+noise_multiplier: 1.3
+target_epsilon: 3.0
+adaptive_noise:
+  enabled: false
+model:
+  name: mobilenetv3_small_100

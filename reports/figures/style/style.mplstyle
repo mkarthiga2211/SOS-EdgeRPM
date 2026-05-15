@@ -1,0 +1,28 @@
+# Matplotlib style for IEEE/Elsevier Journals
+font.family: sans-serif
+font.sans-serif: Arial, Helvetica, DejaVu Sans
+font.size: 10
+axes.titlesize: 12
+axes.labelsize: 10
+xtick.labelsize: 8
+ytick.labelsize: 8
+legend.fontsize: 8
+figure.titlesize: 14
+
+# Spines
+axes.spines.top: False
+axes.spines.right: False
+axes.linewidth: 0.8
+
+# Colors (Viridis-like / Nature-inspired)
+axes.prop_cycle: cycler('color', ['1f77b4', 'ff7f0e', '2ca02c', 'd62728', '9467bd', '8c564b', 'e377c2', '7f7f7f', 'bcbd22', '17becf'])
+
+# Grids
+axes.grid: True
+grid.alpha: 0.3
+grid.linestyle: --
+
+# Output
+figure.dpi: 300
+savefig.bbox: tight
+savefig.pad_inches: 0.1

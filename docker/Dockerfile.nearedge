@@ -1,0 +1,13 @@
+# NEAR Tier - Jetson Nano Emulator
+FROM nvcr.io/nvidia/l4t-pytorch:r35.4.1
+ 
+RUN pip install --no-cache-dir \
+    onnxruntime-gpu \
+    flask \
+    loguru
+ 
+WORKDIR /app
+COPY . /app
+ 
+EXPOSE 5002
+CMD ["python", "src/sosedgerpm/edge/runtime_server.py", "--tier", "nearedge"]
